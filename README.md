@@ -30,7 +30,7 @@ It works for **any subject**: mathematics, complex analysis, coding, electronics
 
 ## Install
 
-1. Zip the `guided-tutor` folder so that `SKILL.md` sits inside it (or download the release zip).
+1. Put `SKILL.md` inside a folder named `guided-tutor` and zip that folder (the zip must contain `guided-tutor/SKILL.md`).
 2. In Claude, go to **Settings → Customize → Skills**, upload the zip and enable it.
 
 ## Quick start
@@ -138,11 +138,12 @@ Hinted, corrected or revealed answers are useful practice but earn no independen
 ## Repository contents
 
 ```text
-guided-tutor/
+.
 ├── SKILL.md    # the full skill definition
-└── README.md   # this file
+├── README.md   # this file
+└── LICENSE     # MIT
 ```
 
 ## License
 
-No license has been specified yet. Add one before sharing or reusing this work.
+Released under the [MIT License](LICENSE).
