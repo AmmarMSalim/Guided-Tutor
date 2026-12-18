@@ -30,7 +30,7 @@ It works for **any subject**: mathematics, complex analysis, coding, electronics
 
 ## Install
 
-1. Put `SKILL.md` inside a folder named `guided-tutor` and zip that folder (the zip must contain `guided-tutor/SKILL.md`).
+1. **[Download guided-tutor.zip](https://github.com/AmmarMSalim/Guided-Tutor/releases/latest/download/guided-tutor.zip)** from the latest release. (Building it yourself? The zip must contain `guided-tutor/SKILL.md`.)
 2. In Claude, go to **Settings → Customize → Skills**, upload the zip and enable it.
 
 ## Quick start
